@@ -1,0 +1,71 @@
+name: ie_manament
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_easyloading: ^3.0.5
+  flutter_localizations:
+    sdk: flutter
+  freezed_annotation: ^2.4.4
+  gap: ^3.0.1
+  get: ^4.6.6
+  json_annotation: ^4.9.0
+  json_serializable: ^6.8.0
+  logger: ^2.4.0
+  path_provider: ^2.1.5
+  shared_preferences: ^2.3.2
+  dartz: ^0.10.1
+  http: ^1.2.2
+  intl: 0.20.2
+  file_picker: ^10.3.3
+  cross_file: ^0.3.4+2
+  go_router: ^16.2.2
+  universal_html: ^2.2.4
+  csv: ^6.0.0
+  file_saver: ^0.3.1
+  animated_custom_dropdown: ^3.1.1
+  pdf: ^3.11.3
+  scrollable_positioned_list: ^0.3.8
+  web: ^1.1.1
+  flutter_svg: ^2.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.13
+  freezed: ^2.5.7
+  flutter_launcher_icons: "^0.14.4"
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  remove_alpha_ios: true
+  image_path: "assets/icons/logo_app.png"
+  web:
+    generate: true
+    image_path: "assets/icons/logo_app.png"
+    background_color: "#hexcode"
+    theme_color: "#hexcode"
+  windows:
+    generate: true
+    image_path: "assets/icons/logo_app.png"
+    icon_size: 48 # min:48, max:256, default: 48
+  macos:
+    generate: true
+    image_path: "assets/icons/logo_app.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/fonts/
+    - assets/icons/
+
